@@ -1,0 +1,1028 @@
+/* ==========================================
+   GARUDA AIRWAYS
+   PROFESSIONAL PAYMENT PAGE
+========================================== */
+
+
+/* ==========================================
+   RESET
+========================================== */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    font-family: 'Poppins', sans-serif;
+
+}
+
+
+/* ==========================================
+   BODY
+========================================== */
+
+body {
+
+    min-height: 100vh;
+
+    background:
+
+    linear-gradient(
+        rgba(5, 16, 40, .94),
+        rgba(5, 16, 40, .94)
+    ),
+
+    url("../assets/booking-bg.png");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+    color: #fff;
+
+}
+
+
+/* ==========================================
+   MAIN PAYMENT SECTION
+========================================== */
+
+.payment {
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    padding: 45px 20px;
+
+}
+
+
+/* ==========================================
+   CONTAINER
+========================================== */
+
+.payment-container {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+}
+
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.payment-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+
+}
+
+
+/* BRAND */
+
+.brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+}
+
+
+.brand-icon {
+
+    width: 50px;
+
+    height: 50px;
+
+    border-radius: 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: rgba(0, 212, 255, .12);
+
+    border: 1px solid rgba(0, 212, 255, .20);
+
+    color: #00d4ff;
+
+    font-size: 22px;
+
+    box-shadow:
+
+    0 0 20px rgba(0,212,255,.08);
+
+}
+
+
+.brand h1 {
+
+    font-size: 22px;
+
+    font-weight: 700;
+
+}
+
+
+.brand p {
+
+    font-size: 11px;
+
+    opacity: .55;
+
+    margin-top: 2px;
+
+}
+
+
+/* SECURE BADGE */
+
+.secure-badge {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 10px 17px;
+
+    border-radius: 30px;
+
+    background: rgba(0, 255, 170, .07);
+
+    border: 1px solid rgba(0, 255, 170, .16);
+
+    color: #55e6aa;
+
+    font-size: 12px;
+
+}
+
+
+.secure-badge i {
+
+    font-size: 14px;
+
+}
+
+
+/* ==========================================
+   PAGE TITLE
+========================================== */
+
+.page-title {
+
+    margin-bottom: 25px;
+
+}
+
+
+.page-title h2 {
+
+    font-size: 30px;
+
+    color: #fff;
+
+}
+
+
+.page-title p {
+
+    margin-top: 6px;
+
+    font-size: 13px;
+
+    opacity: .55;
+
+}
+
+
+/* ==========================================
+   MAIN GRID
+========================================== */
+
+.payment-grid {
+
+    display: grid;
+
+    grid-template-columns: 1.25fr .75fr;
+
+    gap: 22px;
+
+}
+
+
+/* ==========================================
+   PAYMENT CARD
+========================================== */
+
+.payment-card {
+
+    background:
+
+    rgba(255,255,255,.065);
+
+    border: 1px solid rgba(255,255,255,.10);
+
+    backdrop-filter: blur(18px);
+
+    border-radius: 20px;
+
+    padding: 24px;
+
+    margin-bottom: 20px;
+
+    box-shadow:
+
+    0 15px 45px rgba(0,0,0,.20);
+
+}
+
+
+/* ==========================================
+   CARD TITLE
+========================================== */
+
+.card-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.card-title i {
+
+    color: #00d4ff;
+
+    font-size: 16px;
+
+}
+
+
+.card-title h3 {
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+}
+
+
+/* ==========================================
+   AIRLINE
+========================================== */
+
+.airline-name {
+
+    font-size: 12px;
+
+    opacity: .55;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* ==========================================
+   ROUTE
+========================================== */
+
+.route {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+
+.city {
+
+    width: 40%;
+
+}
+
+
+.city strong {
+
+    display: block;
+
+    font-size: 24px;
+
+    font-weight: 600;
+
+}
+
+
+.city span {
+
+    display: block;
+
+    margin-top: 3px;
+
+    font-size: 10px;
+
+    opacity: .50;
+
+}
+
+
+/* ROUTE LINE */
+
+.route-line {
+
+    flex: 1;
+
+    position: relative;
+
+}
+
+
+.route-line::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    right: 0;
+
+    top: 50%;
+
+    height: 1px;
+
+    background:
+
+    rgba(255,255,255,.20);
+
+}
+
+
+.route-line i {
+
+    position: relative;
+
+    z-index: 2;
+
+    display: block;
+
+    width: 34px;
+
+    height: 34px;
+
+    line-height: 34px;
+
+    text-align: center;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    background: #0a1c3d;
+
+    color: #00d4ff;
+
+    font-size: 13px;
+
+    border: 1px solid rgba(0,212,255,.25);
+
+}
+
+
+/* ==========================================
+   FLIGHT INFORMATION
+========================================== */
+
+.flight-info {
+
+    display: grid;
+
+    grid-template-columns:
+
+    repeat(3,1fr);
+
+    gap: 10px;
+
+    margin-top: 25px;
+
+}
+
+
+.info-box {
+
+    padding: 13px;
+
+    border-radius: 11px;
+
+    background:
+
+    rgba(255,255,255,.035);
+
+    border: 1px solid rgba(255,255,255,.05);
+
+}
+
+
+.info-box span {
+
+    display: block;
+
+    font-size: 9px;
+
+    opacity: .45;
+
+    margin-bottom: 5px;
+
+    text-transform: uppercase;
+
+}
+
+
+.info-box strong {
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+}
+
+
+/* ==========================================
+   PASSENGERS
+========================================== */
+
+.passenger-card {
+
+    margin-bottom: 0;
+
+}
+
+
+.passenger-row {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 13px 0;
+
+    border-bottom:
+
+    1px solid rgba(255,255,255,.07);
+
+}
+
+
+.passenger-row:last-child {
+
+    border-bottom: none;
+
+    padding-bottom: 0;
+
+}
+
+
+.passenger-left {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+}
+
+
+.passenger-icon {
+
+    width: 38px;
+
+    height: 38px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background:
+
+    rgba(0,212,255,.09);
+
+    color: #00d4ff;
+
+    font-size: 13px;
+
+}
+
+
+.passenger-name {
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+.passenger-seat {
+
+    font-size: 10px;
+
+    opacity: .50;
+
+    margin-top: 3px;
+
+}
+
+
+.class-badge {
+
+    padding: 5px 9px;
+
+    border-radius: 7px;
+
+    background:
+
+    rgba(255,215,0,.08);
+
+    border: 1px solid rgba(255,215,0,.12);
+
+    color: #ffd700;
+
+    font-size: 9px;
+
+    text-transform: capitalize;
+
+}
+
+
+/* ==========================================
+   PAYMENT METHOD
+========================================== */
+
+.method-list {
+
+    display: grid;
+
+    gap: 10px;
+
+}
+
+
+.method {
+
+    position: relative;
+
+}
+
+
+.method input {
+
+    position: absolute;
+
+    opacity: 0;
+
+}
+
+
+.method label {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 13px;
+
+    border-radius: 12px;
+
+    background:
+
+    rgba(255,255,255,.035);
+
+    border:
+
+    1px solid rgba(255,255,255,.08);
+
+    cursor: pointer;
+
+    transition: .25s ease;
+
+}
+
+
+.method label:hover {
+
+    border-color:
+
+    rgba(0,212,255,.45);
+
+    background:
+
+    rgba(0,212,255,.06);
+
+}
+
+
+.method label i {
+
+    width: 28px;
+
+    text-align: center;
+
+    color: #00d4ff;
+
+    font-size: 17px;
+
+}
+
+
+.method label span {
+
+    display: block;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+}
+
+
+.method label small {
+
+    display: block;
+
+    font-size: 9px;
+
+    opacity: .45;
+
+    margin-top: 2px;
+
+}
+
+
+/* SELECTED PAYMENT METHOD */
+
+.method input:checked + label {
+
+    border-color: #00d4ff;
+
+    background:
+
+    rgba(0,212,255,.09);
+
+    box-shadow:
+
+    0 0 0 1px rgba(0,212,255,.08);
+
+}
+
+
+/* ==========================================
+   PRICE SUMMARY
+========================================== */
+
+.price-card {
+
+    margin-top: 0;
+
+}
+
+
+.price-line {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 8px 0;
+
+    font-size: 12px;
+
+}
+
+
+.price-line span {
+
+    opacity: .55;
+
+}
+
+
+.price-line strong {
+
+    font-weight: 500;
+
+}
+
+
+.discount {
+
+    color: #55e6aa;
+
+}
+
+
+/* TOTAL */
+
+.total-line {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-top: 12px;
+
+    padding-top: 17px;
+
+    border-top:
+
+    1px solid rgba(255,255,255,.10);
+
+}
+
+
+.total-line span {
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+}
+
+
+.total-line strong {
+
+    font-size: 23px;
+
+    color: #ffd700;
+
+}
+
+
+/* ==========================================
+   PAY BUTTON
+========================================== */
+
+.pay-btn {
+
+    margin-top: 20px;
+
+}
+
+
+.pay-btn button {
+
+    width: 100%;
+
+    padding: 14px 20px;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #ffd700,
+        #ffbf00
+    );
+
+    color: #081b3a;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+
+}
+
+
+.pay-btn button:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+
+    0 10px 25px rgba(255,215,0,.18);
+
+}
+
+
+.pay-btn button i {
+
+    margin-right: 7px;
+
+}
+
+
+/* ==========================================
+   SECURITY NOTE
+========================================== */
+
+.security-note {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 6px;
+
+    margin-top: 13px;
+
+    font-size: 9px;
+
+    opacity: .45;
+
+}
+
+
+.security-note i {
+
+    color: #55e6aa;
+
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media(max-width:850px) {
+
+    .payment-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:600px) {
+
+    .payment {
+
+        padding: 25px 14px;
+
+    }
+
+
+    .payment-header {
+
+        align-items: flex-start;
+
+    }
+
+
+    .brand h1 {
+
+        font-size: 18px;
+
+    }
+
+
+    .brand-icon {
+
+        width: 43px;
+
+        height: 43px;
+
+    }
+
+
+    .secure-badge {
+
+        padding: 8px 10px;
+
+        font-size: 9px;
+
+    }
+
+
+    .page-title h2 {
+
+        font-size: 23px;
+
+    }
+
+
+    .payment-card {
+
+        padding: 18px;
+
+    }
+
+
+    .city strong {
+
+        font-size: 19px;
+
+    }
+
+
+    .flight-info {
+
+        grid-template-columns:
+
+        repeat(2,1fr);
+
+    }
+
+}
+
+
+/* ==========================================
+   VERY SMALL MOBILE
+========================================== */
+
+@media(max-width:400px) {
+
+    .payment-header {
+
+        flex-direction: column;
+
+    }
+
+
+    .secure-badge {
+
+        align-self: flex-start;
+
+    }
+
+
+    .route {
+
+        gap: 8px;
+
+    }
+
+
+    .city strong {
+
+        font-size: 17px;
+
+    }
+
+
+    .flight-info {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}

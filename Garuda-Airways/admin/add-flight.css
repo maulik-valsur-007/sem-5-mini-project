@@ -1,0 +1,907 @@
+/* =========================================================
+   GARUDA AIRWAYS
+   ADD FLIGHT PAGE CSS
+========================================================= */
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    font-family: "Poppins", sans-serif;
+
+    background: #18243d;
+
+    color: #ffffff;
+
+}
+
+
+/* =========================================================
+   MAIN PAGE
+========================================================= */
+
+.flight-page {
+
+    width: 100%;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 45px 25px 70px;
+
+}
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.page-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+
+}
+
+
+.page-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+
+.page-title-icon {
+
+    width: 60px;
+
+    height: 60px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #ffd400;
+
+    color: #18243d;
+
+    border-radius: 15px;
+
+    font-size: 24px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+
+}
+
+
+.page-title h1 {
+
+    color: #ffffff;
+
+    font-size: 32px;
+
+    font-weight: 700;
+
+}
+
+
+.page-title p {
+
+    margin-top: 5px;
+
+    color: #aab6ca;
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================================
+   BACK BUTTON
+========================================================= */
+
+.back-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 12px 18px;
+
+    background: #2d3952;
+
+    color: #ffffff;
+
+    border: 1px solid #46536b;
+
+    border-radius: 9px;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    transition: 0.25s;
+
+}
+
+
+.back-btn:hover {
+
+    background: #00c7f2;
+
+    color: #18243d;
+
+    border-color: #00c7f2;
+
+    transform: translateY(-2px);
+
+}
+
+
+/* =========================================================
+   ALERT
+========================================================= */
+
+.alert {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 15px 18px;
+
+    margin-bottom: 22px;
+
+    border-radius: 10px;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+}
+
+
+.alert-success {
+
+    background: #173f3c;
+
+    color: #42e8c5;
+
+    border: 1px solid #28675e;
+
+}
+
+
+.alert-error {
+
+    background: #482b38;
+
+    color: #ff7379;
+
+    border: 1px solid #70404b;
+
+}
+
+
+/* =========================================================
+   FORM CARD
+========================================================= */
+
+.form-card {
+
+    width: 100%;
+
+    padding: 32px;
+
+    background: #2d3952;
+
+    border: 1px solid #414e67;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 18px 45px rgba(0, 0, 0, 0.25);
+
+}
+
+
+/* =========================================================
+   FORM SECTION
+========================================================= */
+
+.form-section {
+
+    margin-bottom: 38px;
+
+}
+
+
+.form-section:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+/* =========================================================
+   SECTION HEADING
+========================================================= */
+
+.section-heading {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding-bottom: 15px;
+
+    margin-bottom: 23px;
+
+    border-bottom: 1px solid #46536b;
+
+}
+
+
+.section-heading i {
+
+    color: #ffd400;
+
+    font-size: 17px;
+
+}
+
+
+.section-heading h2 {
+
+    color: #ffffff;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================================
+   FORM GRID
+========================================================= */
+
+.form-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 21px;
+
+}
+
+
+/* =========================================================
+   FORM GROUP
+========================================================= */
+
+.form-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+.form-group label {
+
+    margin-bottom: 8px;
+
+    color: #d6deeb;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+.form-group label span {
+
+    color: #ff5962;
+
+}
+
+
+/* =========================================================
+   INPUT / SELECT
+========================================================= */
+
+.form-group input,
+.form-group select {
+
+    width: 100%;
+
+    min-height: 50px;
+
+    padding: 12px 14px;
+
+    background: #202c45;
+
+    color: #ffffff;
+
+    border: 1px solid #4a5770;
+
+    border-radius: 9px;
+
+    outline: none;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 13px;
+
+    transition: 0.25s;
+
+}
+
+
+.form-group input::placeholder {
+
+    color: #8996aa;
+
+}
+
+
+.form-group input:focus,
+.form-group select:focus {
+
+    border-color: #00c7f2;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(0, 199, 242, 0.12);
+
+}
+
+
+.form-group input[type="date"],
+.form-group input[type="time"] {
+
+    color-scheme: dark;
+
+}
+
+
+.form-group select {
+
+    cursor: pointer;
+
+}
+
+
+/* =========================================================
+   SEAT GRID
+========================================================= */
+
+.seat-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+
+}
+
+
+/* =========================================================
+   SEAT BOX
+========================================================= */
+
+.seat-box {
+
+    padding: 20px;
+
+    background: #26334c;
+
+    border: 1px solid #46536b;
+
+    border-radius: 14px;
+
+    transition: 0.25s;
+
+}
+
+
+.seat-box:hover {
+
+    border-color: #00c7f2;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.18);
+
+}
+
+
+/* =========================================================
+   SEAT BOX HEADER
+========================================================= */
+
+.seat-box-header {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    margin-bottom: 16px;
+
+}
+
+
+.seat-box-icon {
+
+    width: 43px;
+
+    height: 43px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #203c55;
+
+    color: #00c7f2;
+
+    border-radius: 10px;
+
+}
+
+
+.seat-box h3 {
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+}
+
+
+.seat-box p {
+
+    margin-top: 3px;
+
+    color: #91a0b5;
+
+    font-size: 10px;
+
+}
+
+
+/* =========================================================
+   SEAT INPUT
+========================================================= */
+
+.seat-box input {
+
+    width: 100%;
+
+    min-height: 50px;
+
+    padding: 12px 14px;
+
+    background: #202c45;
+
+    color: #ffffff;
+
+    border: 1px solid #4a5770;
+
+    border-radius: 9px;
+
+    outline: none;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 14px;
+
+    transition: 0.25s;
+
+}
+
+
+.seat-box input::placeholder {
+
+    color: #8996aa;
+
+}
+
+
+.seat-box input:focus {
+
+    border-color: #00c7f2;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(0, 199, 242, 0.12);
+
+}
+
+
+.seat-box input[type="number"] {
+
+    color-scheme: dark;
+
+}
+
+
+/* =========================================================
+   SEAT SUMMARY
+========================================================= */
+
+.seat-summary {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 12px;
+
+    margin-top: 20px;
+
+}
+
+
+.summary-box {
+
+    padding: 15px;
+
+    background: #202c45;
+
+    border: 1px solid #414e67;
+
+    border-radius: 11px;
+
+    text-align: center;
+
+}
+
+
+.summary-box span {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #9aa7bb;
+
+    font-size: 11px;
+
+}
+
+
+.summary-box strong {
+
+    color: #ffffff;
+
+    font-size: 21px;
+
+}
+
+
+/* =========================================================
+   TOTAL BOX
+========================================================= */
+
+.total-box {
+
+    background: #ffd400;
+
+    border-color: #ffd400;
+
+}
+
+
+.total-box span {
+
+    color: #18243d;
+
+}
+
+
+.total-box strong {
+
+    color: #18243d;
+
+}
+
+
+/* =========================================================
+   FORM ACTIONS
+========================================================= */
+
+.form-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    padding-top: 24px;
+
+    margin-top: 28px;
+
+    border-top: 1px solid #46536b;
+
+}
+
+
+/* =========================================================
+   CANCEL BUTTON
+========================================================= */
+
+.cancel-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 12px 22px;
+
+    background: #414d65;
+
+    color: #ffffff;
+
+    border: 1px solid #56627a;
+
+    border-radius: 9px;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    transition: 0.25s;
+
+}
+
+
+.cancel-btn:hover {
+
+    background: #536079;
+
+    transform: translateY(-2px);
+
+}
+
+
+/* =========================================================
+   SAVE BUTTON
+========================================================= */
+
+.save-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 12px 22px;
+
+    background: #00c7f2;
+
+    color: #18243d;
+
+    border: none;
+
+    border-radius: 9px;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+
+}
+
+
+.save-btn:hover {
+
+    background: #1bd3fa;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 22px
+        rgba(0, 199, 242, 0.25);
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1050px) {
+
+    .form-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+
+    .seat-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .seat-summary {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .flight-page {
+
+        padding:
+            25px 15px 50px;
+
+    }
+
+
+    .page-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+
+    .page-title h1 {
+
+        font-size: 25px;
+
+    }
+
+
+    .form-card {
+
+        padding: 20px;
+
+    }
+
+
+    .form-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .seat-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .seat-summary {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+
+    .form-actions {
+
+        flex-direction: column;
+
+    }
+
+
+    .cancel-btn,
+    .save-btn {
+
+        width: 100%;
+
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .seat-summary {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .page-title-icon {
+
+        width: 52px;
+
+        height: 52px;
+
+    }
+
+
+    .page-title h1 {
+
+        font-size: 22px;
+
+    }
+
+}

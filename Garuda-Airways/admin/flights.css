@@ -1,0 +1,896 @@
+/* =========================================================
+   GARUDA AIRWAYS
+   MANAGE FLIGHTS PAGE
+   ========================================================= */
+
+
+/* =========================================================
+   RESET
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   BODY
+   ========================================================= */
+
+body {
+
+    font-family: "Poppins", sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #111d36 0%,
+            #182642 50%,
+            #111d36 100%
+        );
+
+    color: #ffffff;
+
+    min-height: 100vh;
+
+}
+
+
+/* =========================================================
+   MAIN PAGE
+   ========================================================= */
+
+.flights-page {
+
+    width: 100%;
+
+    max-width: 1180px;
+
+    margin: 0 auto;
+
+    padding: 75px 30px 60px;
+
+}
+
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+
+.page-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 25px;
+
+    margin-bottom: 55px;
+
+}
+
+
+/* =========================================================
+   TITLE
+   ========================================================= */
+
+.page-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+}
+
+
+.title-icon {
+
+    width: 70px;
+
+    height: 70px;
+
+    border-radius: 16px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #0a223f;
+
+    color: #ffffff;
+
+    font-size: 30px;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.25);
+
+}
+
+
+.page-title h1 {
+
+    font-size: 36px;
+
+    font-weight: 700;
+
+    color: #ffffff;
+
+    line-height: 1.2;
+
+}
+
+
+.page-title p {
+
+    margin-top: 8px;
+
+    color: #aab6ca;
+
+    font-size: 14px;
+
+}
+
+
+/* =========================================================
+   ADD FLIGHT BUTTON
+   ========================================================= */
+
+.add-flight-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 15px 22px;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0b315d,
+            #1264c7
+        );
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.25);
+
+    transition: 0.25s ease;
+
+}
+
+
+.add-flight-btn:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, 0.35);
+
+}
+
+
+/* =========================================================
+   MAIN CARD
+   ========================================================= */
+
+.flights-card {
+
+    width: 100%;
+
+    background: #293650;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.25);
+
+}
+
+
+/* =========================================================
+   CARD HEADER
+   ========================================================= */
+
+.card-header {
+
+    padding: 27px 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background: #293650;
+
+}
+
+
+.card-header h2 {
+
+    font-size: 22px;
+
+    color: #ffffff;
+
+    font-weight: 700;
+
+}
+
+
+.card-header p {
+
+    margin-top: 5px;
+
+    color: #aab6ca;
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================================
+   FLIGHT COUNT
+   ========================================================= */
+
+.flight-count {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 10px 16px;
+
+    border-radius: 9px;
+
+    background: #36445f;
+
+    color: #ffffff;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+}
+
+
+.flight-count i {
+
+    color: #00c7ff;
+
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+   ========================================================= */
+
+.table-wrapper {
+
+    width: 100%;
+
+    overflow-x: auto;
+
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.flight-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 1000px;
+
+}
+
+
+/* =========================================================
+   TABLE HEADER
+   ========================================================= */
+
+.flight-table thead {
+
+    background: #ffd400;
+
+}
+
+
+.flight-table th {
+
+    padding: 20px 18px;
+
+    text-align: left;
+
+    color: #101c35;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+}
+
+
+/* =========================================================
+   TABLE BODY
+   ========================================================= */
+
+.flight-table tbody tr {
+
+    background: #293650;
+
+    border-bottom: 1px solid #3c4860;
+
+    transition: 0.2s ease;
+
+}
+
+
+.flight-table tbody tr:last-child {
+
+    border-bottom: none;
+
+}
+
+
+.flight-table tbody tr:hover {
+
+    background: #313e59;
+
+}
+
+
+.flight-table td {
+
+    padding: 20px 18px;
+
+    color: #f5f7fb;
+
+    font-size: 14px;
+
+    white-space: nowrap;
+
+}
+
+
+/* =========================================================
+   ID
+   ========================================================= */
+
+.flight-id {
+
+    font-weight: 600;
+
+    color: #dce5f5 !important;
+
+}
+
+
+/* =========================================================
+   AIRLINE
+   ========================================================= */
+
+.airline-cell {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    font-weight: 500;
+
+}
+
+
+.airline-icon {
+
+    width: 38px;
+
+    height: 38px;
+
+    border-radius: 9px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #0b304f;
+
+    color: #00c7ff;
+
+    font-size: 16px;
+
+}
+
+
+/* =========================================================
+   FLIGHT NUMBER
+   ========================================================= */
+
+.flight-number {
+
+    display: inline-block;
+
+    padding: 7px 11px;
+
+    border-radius: 7px;
+
+    background: #37445d;
+
+    color: #ffffff;
+
+    font-weight: 600;
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================================
+   ROUTE
+   ========================================================= */
+
+.route {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+
+.route strong {
+
+    color: #ffffff;
+
+    font-weight: 500;
+
+}
+
+
+.route i {
+
+    color: #00c7ff;
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================================
+   DATE
+   ========================================================= */
+
+.date-cell {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #dbe3f1;
+
+}
+
+
+.date-cell i {
+
+    color: #00c7ff;
+
+}
+
+
+/* =========================================================
+   PRICE
+   ========================================================= */
+
+.price {
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+}
+
+
+/* =========================================================
+   STATUS
+   ========================================================= */
+
+.status {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 7px 13px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+.status-dot {
+
+    width: 7px;
+
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: currentColor;
+
+}
+
+
+.status-on-time {
+
+    background: #193d35;
+
+    color: #49d6a3;
+
+}
+
+
+.status-delayed {
+
+    background: #4b3c1d;
+
+    color: #ffc857;
+
+}
+
+
+.status-boarding {
+
+    background: #193b50;
+
+    color: #36c7ff;
+
+}
+
+
+.status-cancelled {
+
+    background: #4a252b;
+
+    color: #ff6b6b;
+
+}
+
+
+.status-completed {
+
+    background: #303b4f;
+
+    color: #aebbd0;
+
+}
+
+
+/* =========================================================
+   ACTIONS
+   ========================================================= */
+
+.actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+}
+
+
+/* =========================================================
+   EDIT BUTTON
+   ========================================================= */
+
+.edit-btn {
+
+    width: 45px;
+
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: #00c7ee;
+
+    color: #06253c;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    transition: 0.2s ease;
+
+}
+
+
+.edit-btn:hover {
+
+    background: #18d5fa;
+
+    transform: translateY(-2px);
+
+}
+
+
+/* =========================================================
+   DELETE BUTTON
+   ========================================================= */
+
+.delete-btn {
+
+    width: 45px;
+
+    height: 45px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: #ff4d55;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    transition: 0.2s ease;
+
+}
+
+
+.delete-btn:hover {
+
+    background: #ff3039;
+
+    transform: translateY(-2px);
+
+}
+
+
+/* =========================================================
+   NO FLIGHTS
+   ========================================================= */
+
+.no-flights {
+
+    text-align: center;
+
+    padding: 70px 20px !important;
+
+}
+
+
+.no-flights i {
+
+    font-size: 45px;
+
+    color: #64738d;
+
+    margin-bottom: 15px;
+
+}
+
+
+.no-flights h3 {
+
+    color: #ffffff;
+
+    font-size: 18px;
+
+    margin-bottom: 5px;
+
+}
+
+
+.no-flights p {
+
+    color: #9ba8bc;
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================================
+   BACK BUTTON
+   ========================================================= */
+
+.back-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    margin-top: 30px;
+
+    padding: 12px 18px;
+
+    border: 1px solid #3d4b64;
+
+    border-radius: 9px;
+
+    color: #c8d2e2;
+
+    text-decoration: none;
+
+    background: #202d47;
+
+    font-size: 13px;
+
+    transition: 0.25s ease;
+
+}
+
+
+.back-btn:hover {
+
+    background: #30405c;
+
+    color: #ffffff;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .flights-page {
+
+        padding: 40px 20px;
+
+    }
+
+
+    .page-header {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        margin-bottom: 35px;
+
+    }
+
+
+    .add-flight-btn {
+
+        width: 100%;
+
+        justify-content: center;
+
+    }
+
+
+    .page-title h1 {
+
+        font-size: 30px;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .flights-page {
+
+        padding: 30px 15px;
+
+    }
+
+
+    .page-title {
+
+        gap: 12px;
+
+    }
+
+
+    .title-icon {
+
+        width: 55px;
+
+        height: 55px;
+
+        font-size: 22px;
+
+    }
+
+
+    .page-title h1 {
+
+        font-size: 25px;
+
+    }
+
+
+    .page-title p {
+
+        font-size: 12px;
+
+    }
+
+
+    .card-header {
+
+        padding: 22px;
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 15px;
+
+    }
+
+
+    .flight-count {
+
+        width: 100%;
+
+        justify-content: center;
+
+    }
+
+}

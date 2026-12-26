@@ -1,0 +1,655 @@
+/* =========================================================
+   GARUDA AIRWAYS - EDIT FLIGHT
+   DARK NAVY ADMIN THEME
+========================================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+
+    font-family: "Poppins", sans-serif;
+
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            #111c35,
+            #1b2948
+        );
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   MAIN CONTAINER
+========================================================= */
+
+.edit-container {
+
+    width: 100%;
+
+    max-width: 1150px;
+
+    margin: auto;
+
+    padding: 45px 25px 70px;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.page-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 30px;
+
+    gap: 20px;
+}
+
+
+.header-left {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+}
+
+
+.header-icon {
+
+    width: 68px;
+
+    height: 68px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 17px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0876c9,
+            #0b9fd8
+        );
+
+    color: white;
+
+    font-size: 28px;
+
+    box-shadow:
+        0 10px 25px
+        rgba(0, 0, 0, .25);
+}
+
+
+.header-left h1 {
+
+    font-size: 32px;
+
+    font-weight: 700;
+
+    color: #ffffff;
+
+    line-height: 1.2;
+}
+
+
+.header-left p {
+
+    margin-top: 5px;
+
+    font-size: 13px;
+
+    color: #aebbd0;
+}
+
+
+/* =========================================================
+   BACK BUTTON
+========================================================= */
+
+.back-btn {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 13px 19px;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    color: #ffffff;
+
+    background: #263653;
+
+    border: 1px solid #354663;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    transition: .25s;
+}
+
+
+.back-btn:hover {
+
+    background: #0876c9;
+
+    border-color: #0876c9;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   ERROR
+========================================================= */
+
+.error-message {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 14px 17px;
+
+    margin-bottom: 20px;
+
+    border-radius: 10px;
+
+    background: #4a252d;
+
+    border: 1px solid #74353f;
+
+    color: #ffb8bf;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   MAIN CARD
+========================================================= */
+
+.edit-card {
+
+    background: #293750;
+
+    border-radius: 18px;
+
+    border: 1px solid #3a4963;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 18px 45px
+        rgba(0, 0, 0, .22);
+}
+
+
+/* =========================================================
+   CARD HEADER
+========================================================= */
+
+.card-header {
+
+    padding: 24px 28px;
+
+    border-bottom: 1px solid #3d4b63;
+}
+
+
+.card-header div {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+.card-header i {
+
+    color: #12aee2;
+
+    font-size: 20px;
+}
+
+
+.card-header span {
+
+    font-size: 19px;
+
+    font-weight: 600;
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+form {
+
+    padding: 28px;
+}
+
+
+.form-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 22px 20px;
+}
+
+
+/* =========================================================
+   FORM GROUP
+========================================================= */
+
+.form-group {
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.form-group label {
+
+    margin-bottom: 8px;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    color: #d4dcea;
+}
+
+
+.form-group label span {
+
+    color: #ff6262;
+}
+
+
+/* =========================================================
+   INPUTS
+========================================================= */
+
+.form-group input,
+.form-group select {
+
+    width: 100%;
+
+    height: 50px;
+
+    padding: 0 14px;
+
+    border-radius: 9px;
+
+    border: 1px solid #46556f;
+
+    background: #202c43;
+
+    color: #ffffff;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 13px;
+
+    outline: none;
+
+    transition: .2s;
+}
+
+
+.form-group input::placeholder {
+
+    color: #8290a7;
+}
+
+
+.form-group input:hover,
+.form-group select:hover {
+
+    border-color: #5b6d89;
+}
+
+
+.form-group input:focus,
+.form-group select:focus {
+
+    border-color: #0ca6df;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(12, 166, 223, .12);
+
+    background: #24334d;
+}
+
+
+/* =========================================================
+   SELECT
+========================================================= */
+
+.form-group select {
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   PRICE
+========================================================= */
+
+.price-wrapper {
+
+    position: relative;
+}
+
+
+.price-wrapper span {
+
+    position: absolute;
+
+    left: 14px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #13b1e7;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    z-index: 2;
+}
+
+
+.price-wrapper input {
+
+    padding-left: 32px;
+}
+
+
+/* =========================================================
+   DATE & TIME
+========================================================= */
+
+input[type="date"],
+input[type="time"] {
+
+    color-scheme: dark;
+}
+
+
+/* =========================================================
+   ACTION AREA
+========================================================= */
+
+.form-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 12px;
+
+    margin-top: 30px;
+
+    padding-top: 24px;
+
+    border-top: 1px solid #3d4b63;
+}
+
+
+/* =========================================================
+   CANCEL
+========================================================= */
+
+.cancel-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    min-width: 115px;
+
+    height: 45px;
+
+    padding: 0 18px;
+
+    border-radius: 9px;
+
+    background: #39465c;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    transition: .25s;
+}
+
+
+.cancel-btn:hover {
+
+    background: #46556c;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   UPDATE BUTTON
+========================================================= */
+
+.update-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 9px;
+
+    min-width: 160px;
+
+    height: 45px;
+
+    padding: 0 20px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #087fcf,
+            #09b8e8
+        );
+
+    color: #ffffff;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 7px 18px
+        rgba(0, 166, 230, .18);
+
+    transition: .25s;
+}
+
+
+.update-btn:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 24px
+        rgba(0, 166, 230, .28);
+}
+
+
+.update-btn:active {
+
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 950px) {
+
+    .form-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .edit-container {
+
+        padding:
+            25px 15px 45px;
+    }
+
+
+    .page-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    .back-btn {
+
+        width: 100%;
+
+        justify-content: center;
+    }
+
+
+    .form-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .edit-card {
+
+        border-radius: 14px;
+    }
+
+
+    form {
+
+        padding: 20px;
+    }
+
+
+    .form-actions {
+
+        flex-direction: column-reverse;
+    }
+
+
+    .cancel-btn,
+    .update-btn {
+
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .header-icon {
+
+        width: 55px;
+
+        height: 55px;
+
+        font-size: 22px;
+    }
+
+
+    .header-left h1 {
+
+        font-size: 25px;
+    }
+
+
+    .header-left p {
+
+        font-size: 11px;
+    }
+
+
+    .card-header {
+
+        padding: 20px;
+    }
+
+}

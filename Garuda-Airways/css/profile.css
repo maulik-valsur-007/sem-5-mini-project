@@ -1,0 +1,406 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+
+    min-height: 100vh;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            rgba(4, 24, 55, 0.88),
+            rgba(4, 24, 55, 0.92)
+        ),
+        url("../assets/home-bg.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+}
+
+
+/* ================= NAVBAR ================= */
+
+nav {
+
+    height: 95px;
+
+    background: #061936;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 4%;
+
+    gap: 30px;
+}
+
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-right: auto;
+}
+
+
+.logo img {
+
+    width: 55px;
+
+    height: 55px;
+
+    object-fit: contain;
+}
+
+
+.logo h2 {
+
+    color: #ffd400;
+
+    font-size: 30px;
+
+    font-weight: 700;
+}
+
+
+nav ul {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 42px;
+
+    list-style: none;
+}
+
+
+nav ul li a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+
+nav ul li a:hover,
+nav ul li a.active {
+
+    color: #ffd400;
+}
+
+
+.user {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-left: 30px;
+
+    color: #ffd400;
+
+    font-weight: 600;
+}
+
+
+.user i {
+
+    font-size: 20px;
+}
+
+
+/* ================= PROFILE ================= */
+
+.profile-section {
+
+    min-height: calc(100vh - 155px);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 50px 20px;
+}
+
+
+.profile-card {
+
+    width: 500px;
+
+    max-width: 95%;
+
+    padding: 40px;
+
+    text-align: center;
+
+    border-radius: 25px;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    backdrop-filter: blur(15px);
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+
+.profile-icon {
+
+    width: 90px;
+
+    height: 90px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    background: #ffd400;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #061936;
+
+    font-size: 38px;
+}
+
+
+.profile-card h1 {
+
+    color: #ffd400;
+
+    font-size: 32px;
+
+    margin-bottom: 5px;
+}
+
+
+.welcome {
+
+    color: #d8e2f0;
+
+    margin-bottom: 30px;
+}
+
+
+/* ================= DETAILS ================= */
+
+.profile-details {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+    text-align: left;
+}
+
+
+.detail {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 18px;
+
+    border-radius: 15px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+
+.detail > i {
+
+    width: 40px;
+
+    height: 40px;
+
+    border-radius: 10px;
+
+    background: #ffd400;
+
+    color: #061936;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+.detail div {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+.detail span {
+
+    color: #b9c7d9;
+
+    font-size: 13px;
+}
+
+
+.detail strong {
+
+    color: white;
+
+    font-size: 16px;
+}
+
+
+/* ================= BUTTON ================= */
+
+.back-btn {
+
+    display: inline-block;
+
+    margin-top: 30px;
+
+    padding: 13px 25px;
+
+    border-radius: 10px;
+
+    background: #ffd400;
+
+    color: #061936;
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+
+.back-btn:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(255, 212, 0, 0.3);
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+
+    height: 60px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #061936;
+
+    color: #b9c7d9;
+
+    font-size: 13px;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 900px) {
+
+    nav {
+
+        height: auto;
+
+        padding: 15px;
+
+        flex-wrap: wrap;
+
+    }
+
+    nav ul {
+
+        gap: 18px;
+
+    }
+
+    .user {
+
+        margin-left: 0;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .logo h2 {
+
+        font-size: 22px;
+
+    }
+
+    nav ul {
+
+        width: 100%;
+
+        justify-content: center;
+
+        order: 3;
+
+    }
+
+    .user {
+
+        margin-left: auto;
+
+    }
+
+    .profile-card {
+
+        padding: 25px 18px;
+
+    }
+
+}
